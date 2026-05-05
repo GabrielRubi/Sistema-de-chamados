@@ -16,7 +16,7 @@ public class Main {
             System.out.println("3 - Sair");
             System.out.print("Escolha: ");
             opcao = leitura.nextInt();
-            leitura.nextLine(); // limpar buffer
+            leitura.nextLine();
 
             switch (opcao) {
                 case 1:
@@ -47,6 +47,5 @@ public class Main {
 
         } while (opcao != 3);
 
-        leitura.close();
     }
 }
